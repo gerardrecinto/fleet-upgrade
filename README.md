@@ -44,4 +44,6 @@ Removed APIs checked: `policy/v1beta1` and `batch/v1beta1` (1.25), `autoscaling/
 
 Not verified: it has not driven a real upgrade. The fleet is invented.
 
+Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md). Good first issues are labelled.
+
 MIT licensed.
