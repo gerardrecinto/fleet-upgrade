@@ -1,0 +1,14 @@
+{
+  "clusters": [
+    {"name": "aws-dev-1", "cloud": "aws", "region": "us-west-2", "env": "dev", "version": "1.29", "addons": {"calico": {"version": "3.27", "supports": ["1.29", "1.30", "1.31", "1.32"]}}},
+    {"name": "aws-dev-2", "cloud": "aws", "region": "us-east-1", "env": "dev", "version": "1.29", "addons": {"calico": {"version": "3.27", "supports": ["1.29", "1.30", "1.31", "1.32"]}}},
+    {"name": "azure-dev-1", "cloud": "azure", "region": "westus2", "env": "dev", "version": "1.29", "addons": {}},
+    {"name": "gcp-dev-1", "cloud": "gcp", "region": "us-west1", "env": "dev", "version": "1.30", "addons": {}},
+    {"name": "aws-stage-1", "cloud": "aws", "region": "us-west-2", "env": "stage", "version": "1.29", "addons": {"calico": {"version": "3.27", "supports": ["1.29", "1.30", "1.31", "1.32"]}}},
+    {"name": "aws-prod-west", "cloud": "aws", "region": "us-west-2", "env": "prod", "tier": "low", "version": "1.29", "pair": "aws-prod-east", "addons": {"calico": {"version": "3.27", "supports": ["1.29", "1.30", "1.31", "1.32"]}}},
+    {"name": "aws-prod-east", "cloud": "aws", "region": "us-east-1", "env": "prod", "tier": "low", "version": "1.29", "pair": "aws-prod-west", "addons": {"calico": {"version": "3.27", "supports": ["1.29", "1.30", "1.31", "1.32"]}}},
+    {"name": "azure-prod-1", "cloud": "azure", "region": "westus2", "env": "prod", "tier": "high", "version": "1.30", "pair": "azure-prod-2", "apis_in_use": ["flowcontrol.apiserver.k8s.io/v1beta3"], "addons": {}},
+    {"name": "azure-prod-2", "cloud": "azure", "region": "eastus", "env": "prod", "tier": "high", "version": "1.30", "pair": "azure-prod-1", "addons": {}},
+    {"name": "onprem-prod-1", "cloud": "onprem", "region": "dc-1", "env": "prod", "tier": "high", "version": "1.29", "addons": {"calico": {"version": "3.26", "supports": ["1.29", "1.30", "1.31"]}}}
+  ]
+}
